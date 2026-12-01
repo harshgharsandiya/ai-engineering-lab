@@ -1,3 +1,28 @@
 .env
 _template
 
+venv
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector databases
+chroma/
+chroma_db/
+**/chroma/
+**/chroma_db/
+**/index/
+
+# Serialized / binary data
+*.pkl
+*.pickle
+*.bin
+*.sqlite3
+
+# Embeddings and generated data
+embeddings/
+
+# OS files
+.DS_Store
+Thumbs.db
