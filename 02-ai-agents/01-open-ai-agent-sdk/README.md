@@ -76,3 +76,12 @@ async def forbidden_words_guardrail(
 def fun_name():
     // instruction
 ```
+
+2. Kwars vs Args
+
+- args collects positional arguments into a tuple.
+- kwargs collects keyword arguments into a dictionary.
+- * unpacks a tuple/list.
+- ** unpacks a dictionary.
+
+3. `from __future__ import annotations` always use at beginning of py file

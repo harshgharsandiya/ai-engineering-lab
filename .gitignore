@@ -4,6 +4,7 @@ venv
 
 #Python File Ignore
 __pycache__
+.cache
 
 # Jupyter
 .ipynb_checkpoints/
